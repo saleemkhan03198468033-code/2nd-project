@@ -1,0 +1,222 @@
+
+p,img{
+    
+    border-radius: 30px;
+    margin-left: 15px;
+
+}
+
+   h1{
+    background-color: transparent;
+    border-radius: 20px;
+    border: 1px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 20px;
+    border-style: inset;
+    border-color: rgba(0, 0, 0, 0.911);
+    
+    
+    
+    
+   }
+   .bg-box{
+    padding: 10px;
+    display: inline-block; 
+   }
+button{
+    font-size: 30px;
+    margin-right: px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    text-align: center;
+    margin-left: px;
+     
+    
+}
+.button-box{
+    display: flex;
+    
+}
+button{
+    background-color:transparent;
+    border-radius: 40px;
+    
+}
+h1{
+    font-size: 40px;
+    font-weight: bold;
+    background: linear-gradient(rgb(255, 255, 255),rgb(167, 65, 65) 50%)
+    background-size cover;
+}
+h1{
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+h1{
+    position: relative;
+    padding: 0;
+}
+h1::before{
+    border-radius: 19px;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:url(orignal.png) no-repeat center center/cover;
+    opacity: 70%;
+    z-index: -1;
+
+
+}
+
+    
+.btn{
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+.web-btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:url(web\ design.png) no-repeat center center/cover;
+    opacity: 40%;
+    z-index: -1;
+    border-radius: 30px;
+    
+}
+.text-box{
+    color: rgba(255, 255, 255, 0.932);
+    -webkit-text-stroke: 2px rgb(0, 0, 0);
+}
+.btn{
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+.cbr-btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:url(cyber.png) no-repeat center center/cover;
+    opacity: 40%;
+    z-index: -1;
+    border-radius: 30px;
+}
+.btn{
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+.AI-btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:url(AI.png) no-repeat center center/cover;
+    opacity: 40%;
+    z-index: -1;
+    border-radius: 30px;
+}
+.btn{
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+.mob-btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:url(mob.png) no-repeat center center/cover;
+    opacity: 40%;
+    z-index: -1;
+    border-radius: 30px;
+}
+.btn{
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+h2{
+    background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.185),transparent);
+    font-size: 55px;
+    margin-left: 200px;
+    margin-right: 200px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    padding-left: 20px;
+    border-radius: 25px;
+    
+}
+button{
+    display: inline-block;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+}
+.navbar{
+    background-color:transparent;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin: 0;
+       
+}
+.navbar li{
+    margin: 0 30px;
+    position: relative;
+}
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+.navbar a:hover{
+    color: gold;
+
+
+
+}
+body.dark .btn {
+  color: white;
+}
+body.light button {
+  color: black;
+}
+
+body.dark button {
+  color: white;
+}

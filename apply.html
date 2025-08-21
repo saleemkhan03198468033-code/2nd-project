@@ -1,0 +1,114 @@
+<center>
+  <div class="apply-label">
+    <h2 style="font-size: 22px;font-family:sans-serif;
+    padding-bottom: 80px;color: rgba(0, 0, 0, 0.904)    ;">COMPLETE THE FORM TO APPLY</h2>
+    <label>Name :</label>
+    <input type="text" id="name" placeholder="Enter your name" style="font-size: 16px;">
+    <br><br>
+
+    <label style="font-size: 18px;">Number:</label>
+    <input type="text" id="number" placeholder="Enter your number" style="font-size: 16px;">
+    <br><br>
+
+    <label>Email :</label>
+    <input type="text" id="email" placeholder="Enter your email" style="font-size: 16px;">
+    <br><br>
+
+    <label>Course:</label>
+    <select id="course" style="font-size: 16px;padding: 3px;">
+      <option disabled selected>Choose a course</option>
+      <option>Web Designing</option>
+      <option>Cyber Security</option>
+      <option>Artificial Intelligence</option>
+      <option>Mobile App Development</option>
+    </select>
+    <br><br><br><br><br><br>
+
+    <button class="btn apply-btn" id="applyBtn" disabled style="margin-bottom: 30px;margin-left: 220px;">
+      Apply Now
+    </button>
+  </div>
+</center>
+
+<script>
+  const name = document.getElementById("name");
+  const number = document.getElementById("number");
+  const email = document.getElementById("email");
+  const course = document.getElementById("course");
+  const applyBtn = document.getElementById("applyBtn");
+
+  function checkForm() {
+    if (
+      name.value.trim() !== "" &&
+      number.value.trim() !== "" &&
+      email.value.trim() !== "" &&
+      course.value !== "Choose a course"
+    ) {
+      applyBtn.disabled = false;
+    } else {
+      applyBtn.disabled = true;
+    }
+  }
+
+  name.addEventListener("input", checkForm);
+  number.addEventListener("input", checkForm);
+  email.addEventListener("input", checkForm);
+  course.addEventListener("change", checkForm);
+
+  applyBtn.addEventListener("click", function () {
+    window.location.href = "applynow.html";
+  });
+  
+  const inputs = document.querySelectorAll("input, select");
+
+  inputs.forEach((input, index) => {
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") {
+        e.preventDefault(); 
+        const next = inputs[index + 1];
+        if (next) next.focus();
+      }
+    });
+  });
+
+</script>
+
+<style>
+  .apply-label {
+    margin-top: 90px;
+    background-color: transparent;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-top: 15px;
+    margin-left: 350px;
+    margin-right: 400px;
+    font-size: 19px;
+    font-family: sans-serif;
+    text-align: center;
+  }
+
+  .apply-btn {
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+    padding: 10px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-family: sans-serif, bold;
+    cursor: pointer;
+    transition: 0.3s;
+    display: block;
+    margin: 20px auto;
+    text-decoration: none;
+  }
+
+  .apply-btn:hover:enabled {
+    background-color: black;
+    color: white;
+  }
+
+  .apply-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+</style>
